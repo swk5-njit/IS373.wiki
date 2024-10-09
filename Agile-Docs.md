@@ -27,11 +27,25 @@ Registration and Login: This initiative aims to get to a goal where users will b
     Submission isn't possible until any and all errors are resolved.
 ## Epic 2
 ### User Story 1
+    As a returning user, Isabella needs to be presented with a friendly login screen where she can enter her credentials.
 #### Useful Feature
+    Meaningful interface that presents a login screen with fields for her email and password.
 #### Acceptance Criteria
+    Both the email and password fields must be filled in for submission to be possible.
+    Protect the data gathered from the login screen using secure encryption algorithms.
+    Redirect the user to their unique dashboard within 5 seconds of a successful login attempt.
 ### User Story 2
+    As a normal user, Rachel wants to be notified in the event that she enters the incorrect credentials so that she can correct the errors.
 #### Useful Feature
+    Meaningful error messages that will be presented upon unsuccessful login attempts.
 #### Acceptance Criteria
+    Either an incorrect email (e.g. wrong format) or an incorrect password will trigger a clear error message (e.g. "The credentials you provided are incorrect. Please try again.")
+    Count the number of incorrect attempts made already in the background and lock the account after a certain number of attempts (e.g. Account is locked for 15 minutes after 5 failed attempts.)
 ### User Story 3
+    As a normal user, Michelle wants to be presented with a "Forgot Password" option so that she can easily recover access to her account in the event that she forgets her login credentials.
 #### Useful Feature
+    Friendly and intuitive password reset process that will verify the user's identity and reset the credentials.
 #### Acceptance Criteria
+    An password reset email is sent within 3 to 5 minutes of verifying your identity.
+    The link attached to the email expires within 24 to 48 hours.
+    New password must adhere to the password requirements that were presented upon initial registration.
