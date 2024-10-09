@@ -25,7 +25,7 @@ Registration and Login: This initiative aims to get to a goal where users will b
     Data validation for all data fields with appropriate error messages (e.g. "Password doesn't meet one or more minimum requirements.")
     Error messages disappear upon correcting the data on the form.
     Submission isn't possible until any and all errors are resolved.
-## Epic 2
+## Epic 2: Login
 ### User Story 1
     As a returning user, Isabella needs to be presented with a friendly login screen where she can enter her credentials.
 #### Useful Feature
